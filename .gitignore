@@ -1,1 +1,5 @@
 PYTHON/client_secret_*.json
+
+.DS_Store
+tempCodeRunnerFile.py
+__pycache__/
